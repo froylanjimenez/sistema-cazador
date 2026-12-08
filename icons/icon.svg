@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#123a6b"/>
+      <stop offset="1" stop-color="#05070f"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <g filter="url(#glow)" fill="none" stroke="#4fd8ff" stroke-width="14" stroke-linejoin="round">
+    <rect x="96" y="96" width="320" height="320" rx="10" stroke-opacity=".55"/>
+    <path d="M256 120 L360 300 L256 392 L152 300 Z"/>
+  </g>
+  <text x="256" y="318" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="120" fill="#e9faff" filter="url(#glow)">S</text>
+</svg>
